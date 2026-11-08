@@ -1,0 +1,25 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+seeds/*.local.txt
+uploads/
+.server.pid
+.logs/
+
+# Project 09 private files
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+coverage/
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
